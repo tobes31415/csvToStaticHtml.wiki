@@ -1,6 +1,6 @@
 To use this project
 
-1. Download the code
+1. [Download the code](https://github.com/tobes31415/csvToStaticHtml/archive/master.zip)
 1. Run "npm install"
 1. Run "gulp"
 1. Place your data.csv in the 'in' folder
