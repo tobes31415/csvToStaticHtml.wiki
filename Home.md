@@ -1,5 +1,6 @@
 To use this project
 
+1. Download and install [Node JS](https://nodejs.org/)
 1. [Download the code](https://github.com/tobes31415/csvToStaticHtml/archive/master.zip)
 1. Run "npm install"
 1. Run "gulp"
